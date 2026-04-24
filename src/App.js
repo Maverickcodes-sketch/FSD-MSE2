@@ -18,7 +18,7 @@ export default function App() {
     let list = productsData.filter(p => {
       const matchSearch = p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
         p.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        p.category.toLowerCase().includes(searchQuery.toLowerCase()); // Bug 2 fixed
+        p.category.toLowerCase().includes(searchQuery.toLowerCase());
       const matchPrice = p.price >= priceRange.min && p.price <= priceRange.max;//Bug 1 fixed
       const matchCategory = category === 'All' || p.category === category;
       return matchSearch && matchPrice && matchCategory;
